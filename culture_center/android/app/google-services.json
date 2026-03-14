@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "850333358071",
+    "project_id": "culturecenter-ff121",
+    "storage_bucket": "culturecenter-ff121.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:850333358071:android:08f83243e0c068d95dc0f2",
+        "android_client_info": {
+          "package_name": "com.example.culture_center"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "850333358071-lnq3on4r830vjdfl0807uc3acglnejmi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADjMTqKjY4IR2GfwcIK0Wkd4D5tvlJi_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "850333358071-lnq3on4r830vjdfl0807uc3acglnejmi.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
